@@ -28,15 +28,7 @@ Same as `scripts/ri.mjs` and `scripts/liq.mjs`:
 - contract months chosen by expiry with the eight-day early roll for index
   futures; block format is the same 18-field format as the desktop puller.
 
-## Tests
+## Development
 
-```sh
-node --check webapp/app.js
-node --test webapp/tests/pure.test.mjs
-```
-
-Serve locally with:
-
-```sh
-python3 -m http.server 8787 --directory webapp
-```
+The source and tests live in `webapp/` of the private `varis-toolkit` repo.
+Serve the published files locally with `python3 -m http.server 8787`.
